@@ -13,16 +13,7 @@ Bem-vindo ao meu perfil! Sou estagiário no **Itaú Unibanco** na área de Deriv
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Excel](https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![AWS Glue](https://img.shields.io/badge/AWS%20Glue-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
 ![Amazon QuickSight](https://img.shields.io/badge/Amazon%20QuickSight-8C4FFF?style=for-the-badge&logo=amazon-aws&logoColor=white)
-
----
-
-## 📂 Projetos em destaque
-
--
--
--
 
 ---
 
