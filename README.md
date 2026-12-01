@@ -1,6 +1,6 @@
 # 👨🏽‍💻 John
 
-Bem-vindo ao meu perfil! Sou estagiário no **Itaú Unibanco** na área de Derivativos Offshore, trabalhando com dados e automações. Apaixonado por engenharia de dados, cloud e sempre em busca de aprendizado constante.
+Bem-vindo ao meu perfil! Sou Middle Office no **Itaú Unibanco** na área de Derivativos Offshore, trabalhando com produtos de câmbio e swaps e automações visando tornar o processo mais automático. Apaixonado por engenharia de software, dados, cloud e sempre em busca de aprendizado constante.
 
 ---
 
@@ -21,7 +21,6 @@ Bem-vindo ao meu perfil! Sou estagiário no **Itaú Unibanco** na área de Deriv
 
 [![Outlook](https://img.shields.io/badge/E--mail-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white)](mailto:johnmoreira2003@outlook.com.br)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/john--moreira)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5511954627260)
 
 ---
 
