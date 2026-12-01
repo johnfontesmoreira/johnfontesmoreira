@@ -27,7 +27,6 @@ Bem-vindo ao meu perfil! Sou estagiário no **Itaú Unibanco** na área de Deriv
 
 ## ⚡ Curiosidades
 
-- 🏦 Estagiário no Itaú Unibanco — área de Derivativos Offshore
+- 🏦 Middle Office no Itaú Unibanco — área de Derivativos Offshore
 - 📊 Apaixonado por dados, pipelines e automações
-- ☁️ Estudando AWS e Databricks para me tornar Engenheiro de Dados
 - 👨🏽‍🎓 Formado como técnico em eletroeletrônica e mecânico de manutenção industrial!
