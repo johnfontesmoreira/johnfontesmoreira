@@ -7,6 +7,8 @@ Bem-vindo ao meu perfil! Sou Middle Office no **Itaú Unibanco** na área de Der
 ## 🛠️ Tecnologias que trabalho
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat&logo=.net&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-005C84?style=for-the-badge&logo=amazon-dynamodb&logoColor=white)
 ![Power Automate](https://img.shields.io/badge/Power%20Automate-0066FF?style=for-the-badge&logo=microsoft-power-automate&logoColor=white)
 ![Copilot Studio](https://img.shields.io/badge/Copilot%20Studio-6B2FBB?style=for-the-badge&logo=microsoft&logoColor=white)
