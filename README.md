@@ -32,11 +32,11 @@ Sou apaixonado por **engenharia de software, dados e cloud**. Gosto de transform
 ![Copilot Studio](https://img.shields.io/badge/Copilot%20Studio-742774.svg?style=for-the-badge&logo=microsoftcopilot&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811.svg?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Microsoft Excel](https://img.shields.io/badge/Microsoft%20Excel-217346.svg?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Amazon QuickSight](https://img.shields.io/badge/Amazon%20QuickSight-8C4FFF.svg?style=for-the-badge&logo=amazonquicksight&logoColor=white)
 
 ### Cloud
 
 ![AWS](https://img.shields.io/badge/Amazon%20Web%20Services-232F3E.svg?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Amazon QuickSight](https://img.shields.io/badge/Amazon%20QuickSight-8C4FFF.svg?style=for-the-badge&logo=amazonquicksight&logoColor=white)
 
 ---
 
